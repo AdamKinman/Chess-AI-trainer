@@ -1,0 +1,7 @@
+**/__pycache__/
+venv/
+
+AI/model_weights/
+AI/logs/
+
+GameEngine/build/

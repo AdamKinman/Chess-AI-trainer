@@ -1,0 +1,4 @@
+-e ./GameEnginePython
+torch
+PySide6>=6.6
+matplotlib
